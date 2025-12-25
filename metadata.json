@@ -1,0 +1,7 @@
+{
+  "name": "Copy of TrendSentry MT5 Analysis",
+  "description": "A high-performance trading companion that analyzes MetaTrader 5 screenshots for 15M, 1H, and 4H timeframes. It detects market bias and identifies high-probability Order Block entry models using advanced vision AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
